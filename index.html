@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="پرونده سینمایی Assassin's Creed Brotherhood؛ داستان اتزیو آئودیتوره، رم، محفل اساسین‌ها و خاندان بورجیا.">
+  <title>DINO WEB | Assassin's Creed Brotherhood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-label="در حال بارگذاری">
+    <div class="preloader-mark"><img src="brotherhood-logo.png" alt="نشان اساسین"></div>
+    <div class="preloader-line"><span></span></div>
+    <p>هیچ‌چیز واقعی نیست؛ همه‌چیز مجاز است.</p>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="embers" id="embers" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="رفتن به خانه">
+      <img src="brotherhood-logo.png" alt="">
+      <span>DINO<span class="brand-red">WEB</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="nav" id="nav">
+      <a href="#story">داستان</a>
+      <a href="#ezio">اتزیو</a>
+      <a href="#brotherhood">انجمن</a>
+      <a href="#arsenal">زرادخانه</a>
+      <a href="#rome">رم</a>
+      <a href="#legacy">میراث</a>
+    </nav>
+    <a class="top-cta" href="#story">ورود به پرونده <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-scan"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> پرونده شماره ۱۵۱۱ · رم، ایتالیا</div>
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="brotherhood-logo.png" alt="لوگوی انجمن اساسین‌ها">
+          <span class="logo-ring ring-one"></span><span class="logo-ring ring-two"></span>
+        </div>
+        <p class="hero-kicker">یک نفر سقوط می‌کند؛ یک انجمن برمی‌خیزد.</p>
+        <h1>ASSASSIN'S CREED<br><em>BROTHERHOOD</em></h1>
+        <p class="hero-copy">در شهری که فساد بر آن سایه انداخته، عدالت از پشت نقاب بازمی‌گردد. همراه اتزیو آئودیتوره شو؛ استاد اساسین‌ها، معمار یک قیام خاموش و کابوس خاندان بورجیا.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">ورود به داستان <span>✦</span></a>
+          <a class="btn btn-ghost" href="#gallery">تماشای گالری <span>↘</span></a>
+        </div>
+        <div class="hero-meta"><span>۱۵۱۱</span><b></b><span>RENAISSANCE · ROME</span><b></b><span>THE BROTHERHOOD</span></div>
+      </div>
+      <div class="hero-side-note">REQUIESCAT IN PACE</div>
+      <div class="hero-bottom"><span>اسکرول کن تا وارد رم شوی</span><div class="scroll-line"></div><span>01 / 06</span></div>
+      <div class="hero-stamp">D<br><small>W</small></div>
+    </section>
+
+    <section class="intro section-pad reveal" id="intro">
+      <div class="section-index">۰۱ <span> / مقدمه</span></div>
+      <div class="intro-grid">
+        <div>
+          <p class="overline">THE LEGEND RETURNS</p>
+          <h2 class="display-title">تنها یک تیغه کافی نیست؛<br><em>به یک انجمن نیاز است.</em></h2>
+        </div>
+        <div class="intro-text">
+          <p>Assassin’s Creed Brotherhood سومین فصل بزرگ ماجراجویی اتزیو آئودیتوره و ادامه مستقیم روایت Assassin’s Creed II است. این بار سفر فقط درباره انتقام شخصی نیست؛ درباره ساختن چیزی بزرگ‌تر از یک قهرمان است. اتزیو باید از خاکستر خانه‌اش برخیزد، رم را از چنگال بورجیا بیرون بکشد و نسل تازه‌ای از اساسین‌ها را آموزش دهد.</p>
+          <p>بازی در قلب رنسانس ایتالیا جریان دارد؛ جایی که هنر و دانش در کنار خیانت، قدرت‌طلبی و ترس زندگی می‌کنند. خیابان‌های رم هم‌زمان زیبا و بی‌رحم‌اند و هر برج، میدان و کلیسا می‌تواند بخشی از نقشه‌ای بزرگ‌تر باشد.</p>
+          <div class="quote-line">«ما در تاریکی کار می‌کنیم تا به روشنایی خدمت کنیم.»</div>
+        </div>
+      </div>
+      <div class="stat-strip">
+        <div class="stat"><strong data-count="1500">۰</strong><span>سال روایی اصلی</span></div>
+        <div class="stat"><strong data-count="1">۰</strong><span>شهر بزرگ؛ رم</span></div>
+        <div class="stat"><strong data-count="3">۰</strong><span>ستون مرام اساسین</span></div>
+        <div class="stat"><strong data-count="2010">۰</strong><span>سال انتشار بازی</span></div>
+      </div>
+    </section>
+
+    <section class="story-section section-pad" id="story">
+      <div class="section-index">۰۲ <span> / روایت کامل</span></div>
+      <div class="section-heading reveal">
+        <p class="overline">THE FALL OF A DYNASTY</p>
+        <h2 class="display-title">داستانی از <em>خون، خاکستر و رهایی</em></h2>
+        <p>روایت زیر داستان اصلی Brotherhood را از آغاز تا پایان دنبال می‌کند؛ هشدار: شامل اسپویل کامل است.</p>
+      </div>
+      <div class="story-layout">
+        <div class="story-visual reveal">
+          <img src="rome-battle.png" alt="نبرد اساسین‌ها در رم">
+          <div class="visual-caption"><span>ROMA · 1500 AD</span><b>شهر ابدی، زخم ابدی</b></div>
+          <div class="vertical-word">BROTHERHOOD</div>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۱</span><div><h3>بازگشت به مونتریجونی؛ آرامش پیش از سقوط</h3>
+            <p>پس از رویدادهای Assassin’s Creed II، اتزیو همراه خانواده و یارانش به ویلای مونتریجونی بازمی‌گردد. او گمان می‌کند دوران تعقیب و گریز به پایان رسیده است؛ اما آرامش کوتاه است. چزاره بورجیا با پشتیبانی پدرش، رودریگو بورجیا، نیرویی عظیم گرد می‌آورد و به شهر حمله می‌کند. دفاع مونتریجونی درهم می‌شکند، عموی اتزیو، ماریو، کشته می‌شود و سیب عدن به دست دشمن می‌افتد.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۲</span><div><h3>زخم، فرار و تولد دوباره در رم</h3>
+            <p>اتزیو زخمی و خسته از ویرانه‌های خانه‌اش می‌گریزد و به رم می‌رسد؛ شهری که زیر سلطه سیاسی و نظامی بورجیا نفس می‌کشد. نفوذ خاندان در کلیسا، اقتصاد و ارتش گسترده است. اتزیو درمی‌یابد که نابودی یک دشمن کافی نیست؛ ساختار قدرتی که او را حمایت می‌کند نیز باید فروبپاشد. رم به میدان نبرد تازه او تبدیل می‌شود.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۳</span><div><h3>کاترینا، نیکولو و متحدان قدیمی</h3>
+            <p>اتزیو با متحدانی چون نیکولو ماکیاولی و بارتولومئو دالویانو همکاری می‌کند. کاترینا اسفورزا نیز درگیر بازی خطرناک سیاست و اسارت می‌شود. هر متحد بخشی از شبکه مقاومت را شکل می‌دهد: از نیروی نظامی و اطلاعاتی تا نفوذ در میان مردم. اتزیو یاد می‌گیرد که رهبری، تنها به مهارت در نبرد وابسته نیست؛ اعتماد و اتحاد نیز سلاح‌اند.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۴</span><div><h3>آزادسازی رم؛ خاموش کردن برج‌های بورجیا</h3>
+            <p>برای تضعیف کنترل دشمن، اتزیو برج‌های بورجیا را هدف می‌گیرد. او فرماندهان فاسد را از میان برمی‌دارد، مناطق را آزاد می‌کند و کسب‌وکارها و بناهای شهر را دوباره جان می‌دهد. هر منطقه آزادشده، بخشی از رم را از ترس بیرون می‌آورد. شهر کم‌کم از یک قلمرو اشغال‌شده به پایگاه عملیاتی انجمن تبدیل می‌شود.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۵</span><div><h3>ساختن انجمن؛ از تنها تیغه تا ارتش سایه‌ها</h3>
+            <p>اتزیو شهروندان شجاع را به جمع اساسین‌ها دعوت می‌کند. آن‌ها آموزش می‌بینند، مأموریت می‌پذیرند، تجربه کسب می‌کنند و در لحظه‌های حساس به کمک استاد خود می‌آیند. این بخش قلب معنایی بازی است: اتزیو دیگر تنها قهرمان داستان نیست؛ او آموزگار و رهبر نسلی است که می‌تواند بدون حضور همیشگی او نیز برای آزادی بجنگد.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۶</span><div><h3>چزاره بورجیا؛ جاه‌طلبی بی‌مرز</h3>
+            <p>چزاره بیش از آنکه به حکومت بسنده کند، خواهان قدرتی نامحدود است. رابطه پرتنش او با پدرش، جاه‌طلبی نظامی و رفتار بی‌رحمانه‌اش، خاندان بورجیا را به دشمنی خطرناک تبدیل می‌کند. اتزیو با قطع کردن پیوندهای سیاسی و نظامی چزاره، حلقه اطراف او را یکی پس از دیگری از هم می‌پاشد.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۷</span><div><h3>سیب عدن و نبرد نهایی</h3>
+            <p>سیب عدن بار دیگر به مرکز درگیری تبدیل می‌شود؛ اثری باستانی از تمدنی پیشرفته که توانایی‌هایی فراتر از درک انسان دارد. اتزیو از قدرت آن برای مقابله با دشمنان استفاده می‌کند، اما می‌داند که چنین نیرویی می‌تواند حتی صاحبش را به خطر اندازد. رویارویی نهایی با چزاره به بیرون از رم و به سرنوشت سیاسی او ختم می‌شود؛ اتزیو او را شکست می‌دهد و اجازه می‌دهد سرنوشتش به دست پیامدهای اعمال خودش رقم بخورد.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-no">۰۸</span><div><h3>پایان یک فصل؛ آغاز راز بزرگ‌تر</h3>
+            <p>پس از پایان ماجرای اتزیو، روایت به دزموند مایلز و گروهش در زمان حال بازمی‌گردد. آن‌ها با استفاده از دستگاه آنیموس خاطرات اتزیو را تجربه کرده‌اند تا سرنخ‌هایی درباره تمدن پیشین و تهدیدی بزرگ‌تر پیدا کنند. پایان بازی با رویدادی تکان‌دهنده، مسیر داستان را به سوی فصل بعدی مجموعه می‌برد و نشان می‌دهد گذشته هنوز بر زمان حال سایه دارد.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ezio-section section-pad" id="ezio">
+      <div class="section-index">۰۳ <span> / شخصیت محوری</span></div>
+      <div class="ezio-grid">
+        <div class="ezio-image reveal">
+          <img src="ezio-portrait.png" alt="پرتره اتزیو آئودیتوره">
+          <div class="image-frame"></div><span class="image-tag">IL MENTORE</span>
+        </div>
+        <div class="ezio-copy reveal">
+          <p class="overline">EZIO AUDITORE DA FIRENZE</p>
+          <h2 class="display-title">اتزیو آئودیتوره؛<br><em>استادِ سایه‌ها</em></h2>
+          <p>اتزیو در Brotherhood دیگر جوان خام و انتقام‌جوی ابتدای مسیر نیست. او مردی باتجربه است که فقدان، خیانت و مسئولیت را شناخته. لباس سفید و شنل سرخ او فقط ظاهر یک جنگجو نیست؛ نشانه تعهدی است که در برابر مردم و انجمن پذیرفته است.</p>
+          <p>کاریزمای اتزیو از ترکیب آرامش و قاطعیت می‌آید. او می‌تواند در لحظه‌ای با شوخ‌طبعی فضا را سبک کند و لحظه‌ای بعد، با تصمیمی دشوار مسیر یک شهر را تغییر دهد. مهم‌ترین تحول او این است که از یک مبارز ماهر به رهبری تبدیل می‌شود که دیگران را نیز توانمند می‌کند.</p>
+          <div class="trait-grid">
+            <div><b>رهبری</b><span>ساختن نسل تازه‌ای از اساسین‌ها</span></div>
+            <div><b>تدبیر</b><span>ترکیب مخفی‌کاری، سیاست و نبرد</span></div>
+            <div><b>وفاداری</b><span>پایبندی به خانواده و انجمن</span></div>
+            <div><b>اراده</b><span>ایستادگی در برابر قدرت فاسد</span></div>
+          </div>
+          <div class="signature">EZIO AUDITORE <span>— REQUIESCAT IN PACE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="characters section-pad" id="brotherhood">
+      <div class="section-index">۰۴ <span> / چهره‌ها و انجمن</span></div>
+      <div class="section-heading reveal"><p class="overline">ALLIES & ENEMIES</p><h2 class="display-title">هر سایه، <em>داستانی دارد</em></h2><p>آدم‌هایی که مسیر اتزیو را تغییر می‌دهند؛ از همراهان وفادار تا دشمنانی که رم را به زانو درآورده‌اند.</p></div>
+      <div class="character-grid">
+        <article class="character-card reveal"><span>01 / MENTOR</span><h3>اتزیو آئودیتوره</h3><p>استاد اساسین‌ها و رهبر مقاومت در رم؛ مردی که از انتقام به مسئولیت می‌رسد.</p></article>
+        <article class="character-card reveal"><span>02 / ALLY</span><h3>نیکولو ماکیاولی</h3><p>استراتژیست و متفکری سیاسی که در طراحی نقشه‌های بازپس‌گیری رم به اتزیو کمک می‌کند.</p></article>
+        <article class="character-card reveal"><span>03 / ALLY</span><h3>کاترینا اسفورزا</h3><p>بانویی قدرتمند و متحدی سرسخت که در بازی قدرت ایتالیا نقش مهمی دارد.</p></article>
+        <article class="character-card reveal"><span>04 / ALLY</span><h3>بارتولومئو دالویانو</h3><p>فرمانده‌ای جنگجو که نیروی نظامی و پشتیبانی رزمی مقاومت را تقویت می‌کند.</p></article>
+        <article class="character-card enemy reveal"><span>05 / TARGET</span><h3>چزاره بورجیا</h3><p>دشمن اصلی اتزیو؛ جاه‌طلب، بی‌رحم و تشنه سلطه بر ایتالیا.</p></article>
+        <article class="character-card enemy reveal"><span>06 / TARGET</span><h3>رودریگو بورجیا</h3><p>پاپ الکساندر ششم؛ چهره‌ای بانفوذ که قدرت مذهبی و سیاسی را درهم می‌آمیزد.</p></article>
+        <article class="character-card reveal"><span>07 / ALLY</span><h3>لئوناردو داوینچی</h3><p>نابغه‌ای خلاق که اختراعات و دانش فنی‌اش ابزارهای تازه‌ای در اختیار اتزیو می‌گذارد.</p></article>
+        <article class="character-card reveal"><span>08 / PRESENT</span><h3>دزموند مایلز</h3><p>قهرمان خط زمانی مدرن که از طریق آنیموس خاطرات اتزیو را تجربه می‌کند.</p></article>
+      </div>
+      <div class="creed-box reveal">
+        <div class="creed-symbol">✦</div><div><p class="overline">THE THREE TENETS</p><h3>سه اصل بنیادین انجمن</h3><p>تیغه خود را در گوشت بی‌گناه فرو نکن. در برابر دیدگان مردم، خود را پنهان کن. هرگز انجمن را به خطر نینداز. این اصول، محدودیت نیستند؛ یادآوری‌اند که آزادی بدون مسئولیت می‌تواند به همان اندازه خطرناک باشد که استبداد.</p></div>
+      </div>
+    </section>
+
+    <section class="arsenal section-pad" id="arsenal">
+      <div class="section-index">۰۵ <span> / تجهیزات و گیم‌پلی</span></div>
+      <div class="section-heading reveal"><p class="overline">TOOLS OF THE TRADE</p><h2 class="display-title">هنر نبرد، <em>به سبک اساسین</em></h2><p>ابزارها فقط برای کشتن نیستند؛ هرکدام راهی برای کنترل میدان، فرار یا نزدیک شدن بی‌صدا به هدف‌اند.</p></div>
+      <div class="arsenal-grid">
+        <article class="arsenal-card reveal"><div class="arsenal-icon">⌁</div><h3>تیغه مخفی</h3><p>امضای اساسین‌ها؛ سلاحی سریع و پنهان برای ضربه‌ای دقیق در فاصله نزدیک.</p><small>STEALTH · PRECISION</small></article>
+        <article class="arsenal-card reveal"><div class="arsenal-icon">➶</div><h3>تیغه تفنگی</h3><p>ترکیبی مرگبار از مخفی‌کاری و برد بیشتر؛ مناسب زمانی که فاصله اهمیت دارد.</p><small>RANGE · SILENCE</small></article>
+        <article class="arsenal-card reveal"><div class="arsenal-icon">✣</div><h3>شمشیر و خنجر</h3><p>برای نبرد مستقیم، ضدحمله و زنجیره‌کردن ضربات در میان چند دشمن.</p><small>COMBAT · COUNTER</small></article>
+        <article class="arsenal-card reveal"><div class="arsenal-icon">◈</div><h3>بمب‌ها</h3><p>ابزارهای تاکتیکی برای ایجاد حواس‌پرتی، پوشش فرار یا تغییر جریان درگیری.</p><small>TACTICS · DISTRACTION</small></article>
+        <article class="arsenal-card reveal"><div class="arsenal-icon">⌖</div><h3>چشم عقاب</h3><p>توانایی تشخیص هدف‌ها و نشانه‌ها؛ دیدی متفاوت برای خواندن محیط.</p><small>PERCEPTION · FOCUS</small></article>
+        <article class="arsenal-card reveal"><div class="arsenal-icon">♜</div><h3>یاران انجمن</h3><p>فراخواندن اساسین‌های آموزش‌دیده برای پشتیبانی و اجرای هماهنگ مأموریت.</p><small>TEAMWORK · BROTHERHOOD</small></article>
+      </div>
+      <div class="gameplay-banner reveal"><div><p class="overline">A CITY TO RECLAIM</p><h3>رم را از نو بساز.</h3><p>برج‌ها را آزاد کن، اقتصاد شهر را جان بده، مأموریت‌های جانبی را کشف کن و اعضای انجمن را از شاگرد به استاد برسان.</p></div><img src="ezio-combat.png" alt="اتزیو در نبرد با سربازان بورجیا"></div>
+    </section>
+
+    <section class="rome-section section-pad" id="rome">
+      <div class="section-index">۰۶ <span> / شهر رم</span></div>
+      <div class="rome-grid">
+        <div class="rome-copy reveal"><p class="overline">ROMA · THE ETERNAL CITY</p><h2 class="display-title">شهری برای <em>آزاد کردن</em></h2><p>رم در Brotherhood فقط پس‌زمینه نیست؛ شخصیت زنده دیگری در داستان است. میدان‌ها، پشت‌بام‌ها، کلیساها، ویرانه‌ها و محله‌های پرجمعیت، مسیرهای متفاوتی برای حرکت و کشف ایجاد می‌کنند. شهر در آغاز زیر سایه برج‌های بورجیاست، اما با پیشروی اتزیو، چهره‌اش تغییر می‌کند.</p>
+          <ul class="rome-list"><li><b>مرکز شهر</b><span>میدان‌ها، بناهای حکومتی و رفت‌وآمد پرتراکم</span></li><li><b>محله‌های تجاری</b><span>بازارها، مغازه‌ها و فرصت‌های سرمایه‌گذاری</span></li><li><b>بخش‌های تاریخی</b><span>ویرانه‌ها، سازه‌های باستانی و رازهای پنهان</span></li><li><b>واتیکان</b><span>مرکز قدرت مذهبی و سیاسی بورجیا</span></li></ul>
+        </div>
+        <div class="rome-image reveal"><img src="ezio-dark-city.png" alt="رم تاریک در جهان اساسین کرید"><div class="rome-image-caption">THE CITY NEVER FORGETS</div></div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-index">۰۷ <span> / گالری</span></div>
+      <div class="section-heading reveal"><p class="overline">MEMORIES FROM THE ANIMUS</p><h2 class="display-title">چهره‌های یک <em>افسانه</em></h2><p>تصاویر را لمس کن تا در قاب بزرگ‌تر تماشا کنی.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-wide reveal" data-image="rome-battle.png" aria-label="نمایش تصویر نبرد رم"><img src="rome-battle.png" alt="نبرد در رم"><span>THE CITY IS AT WAR</span></button>
+        <button class="gallery-item reveal" data-image="ezio-cover.png" aria-label="نمایش تصویر اتزیو"><img src="ezio-cover.png" alt="اتزیو با لباس اساسین"><span>THE MENTOR</span></button>
+        <button class="gallery-item reveal" data-image="ezio-combat.png" aria-label="نمایش تصویر مبارزه"><img src="ezio-combat.png" alt="اتزیو در نبرد"><span>THE HIDDEN BLADE</span></button>
+        <button class="gallery-item reveal" data-image="ezio-moonlight.png" aria-label="نمایش تصویر ماه"><img src="ezio-moonlight.png" alt="اتزیو زیر نور ماه"><span>SHADOWS OF ROME</span></button>
+        <button class="gallery-item reveal" data-image="ezio-dark-city.png" aria-label="نمایش تصویر شهر تاریک"><img src="ezio-dark-city.png" alt="شهر تاریک"><span>THE ETERNAL CITY</span></button>
+      </div>
+    </section>
+
+    <section class="legacy section-pad" id="legacy">
+      <div class="legacy-bg"></div><div class="section-index">۰۸ <span> / میراث</span></div>
+      <div class="legacy-content reveal"><p class="overline">NOTHING IS TRUE. EVERYTHING IS PERMITTED.</p><h2>یک انجمن،<br><em>هزاران اراده.</em></h2><p>Brotherhood داستان مردی است که یاد می‌گیرد قدرت واقعی در تنها جنگیدن نیست. میراث اتزیو در تیغه‌ای که حمل می‌کند خلاصه نمی‌شود؛ در کسانی ادامه پیدا می‌کند که به آن‌ها امید، مهارت و هدف می‌بخشد.</p><a class="btn btn-primary" href="#home">بازگشت به آغاز ↑</a></div>
+      <img class="legacy-mark" src="brotherhood-logo.png" alt="">
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><img src="brotherhood-logo.png" alt=""><span>DINO<span class="brand-red">WEB</span></span></div>
+    <p>یک ادای احترام هوادارانه به جهان Assassin’s Creed Brotherhood</p>
+    <div class="footer-line"></div>
+    <small>© تمام حقوق این سایت متعلق به تیم برنامه نویسی DinoWeb می‌باشد.</small>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="بازگشت به بالا">↑</button>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="بستن">×</button><img id="lightboxImage" src="" alt="تصویر بزرگ‌شده"></div>
+</body>
+</html>
